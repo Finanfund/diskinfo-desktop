@@ -1,0 +1,9 @@
+/build/
+/dist/
+/frames/
+*.db
+*.db-shm
+*.db-wal
+*.pdb
+*.user
+__pycache__/
