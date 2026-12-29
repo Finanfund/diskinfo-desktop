@@ -4,6 +4,9 @@ Windows 上的本地硬盘监控面板。看见硬盘变热时，不必在三个
 
 [观看 24 秒演示](docs/media/diskinfo-demo.mp4) · [下载 Windows 便携版](https://github.com/Finanfund/diskinfo-desktop/releases/latest)
 
+https://github.com/user-attachments/assets/90a5b1d9-c9d9-4208-b6fb-53df511ea16d
+
+
 ![程序内采集的监控界面：温度、读写曲线和 SMART 属性表；图中两块硬盘均为虚构设备。](https://raw.githubusercontent.com/Finanfund/diskinfo-desktop/main/docs/media/overview.png)
 
 这是独立的 WPF 桌面应用，不是 CrystalDiskInfo 的官方发行版。
